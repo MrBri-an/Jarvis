@@ -115,3 +115,7 @@ scripts/     test_mic / test_wake / test_tts — run these when something's off
   404 appears — it's a one-line config change.
 - Groq currently offers no vision model on the free tier, so vision_click
   is best-effort (`qwen/qwen3.8-27b`) and may fail honestly.
+
+
+
+
